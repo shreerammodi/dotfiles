@@ -60,22 +60,17 @@ rex.bind(P .. "[", "pane.copy_mode.enter")
 rex.bind(P .. "ctrl+e", "client.palette.toggle") -- stand-in for tmux-fzf
 
 -- No prefix -----------------------------------------------------------------
--- C-hjkl moves between panes, unless nvim/vim/fzf is in front, in which case
--- the key goes through so nvim's smart-splits handles it.
--- ponytail: nvim can't hand off to Rex at its edge yet (smart-splits has no Rex backend).
-local passthrough = { nvim = true, vim = true, fzf = true }
-
-local function in_vim(ctx)
-  local ok, p = pcall(rex.block.call, "com.superlogical.terminal", "process", { block_id = ctx.block_id })
-  return ok and p and p.foreground and passthrough[p.foreground.name] or false
-end
+-- C-hjkl moves between panes; when nvim is in front the key goes to it, and
+-- smart-splits-backend-rex hands focus back to Rex at nvim's edge.
+-- The Rex module comes from the checkout nvim's vim.pack installs.
+local ss_rex = os.getenv("HOME")
+  .. "/.local/share/nvim/site/pack/core/opt/smart-splits-backend-rex/rex/lua/smart-splits-rex/init.lua"
+local ss_ok = pcall(function() dofile(ss_rex).setup({ resize_amount = 3 }) end)
 
 for k, d in pairs(dirs) do
-  rex.bind("ctrl+" .. k, function(ctx)
-    if in_vim(ctx) then return false end
-    rex.client.queue("pane.focus", { direction = d })
-    return true
-  end)
+  if ss_ok then
+    rex.bind("ctrl+" .. k, "smart_splits_focus", { direction = d, key = "ctrl+" .. k })
+  end
   rex.bind("ctrl+shift+" .. k, "pane.split." .. d)
 end
 
