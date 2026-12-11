@@ -5,6 +5,7 @@ add({
         version = vim.version.range("3"),
     },
     gh("smart-splits-nvim/backend-tmux"),
+    gh("rawnly/smart-splits-backend-rex"),
 })
 
 vim.opt.background = "dark"
@@ -12,7 +13,10 @@ vim.opt.background = "dark"
 vim.cmd.colorscheme("flexoki")
 
 require("smart-splits").setup({
-    mux = { backend = "smart-splits-backend-tmux" },
+    mux = {
+        backend = vim.env.REX_BLOCK and "smart-splits-backend-rex"
+            or "smart-splits-backend-tmux",
+    },
 })
 
 -- recommended mappings
