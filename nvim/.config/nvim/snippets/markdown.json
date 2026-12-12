@@ -1,0 +1,106 @@
+{
+  "md": {
+    "prefix": "md",
+    "body": [
+      "\\$\\$",
+      "$1",
+      "\\$\\$"
+    ],
+    "description": "Display math"
+  },
+  "ali": {
+    "prefix": "ali",
+    "body": [
+      "\\begin{aligned}",
+      "$0",
+      "\\end{aligned}"
+    ],
+    "description": "aligned"
+  },
+  "mi": {
+    "prefix": "mi",
+    "body": [
+      "\\$$1\\$"
+    ],
+    "description": "Inline math"
+  },
+  "pw": {
+    "prefix": "pw",
+    "body": [
+      "^{$1}"
+    ],
+    "description": "Superscript"
+  },
+  "_": {
+    "prefix": "_",
+    "body": [
+      "_{$1}"
+    ],
+    "description": "Subscript"
+  },
+  "fr": {
+    "prefix": "fr",
+    "body": [
+      "\\frac{$1}{$2}"
+    ],
+    "description": "Fraction"
+  },
+  "cd": {
+    "prefix": "cd",
+    "body": [
+      "\\cdot"
+    ],
+    "description": "\\cdot"
+  },
+  "mid": {
+    "prefix": "mid",
+    "body": [
+      "\\mid"
+    ],
+    "description": "\\mid"
+  },
+  "ra": {
+    "prefix": "ra",
+    "body": [
+      "\\rightarrow"
+    ],
+    "description": "\\rightarrow"
+  },
+  "la": {
+    "prefix": "la",
+    "body": [
+      "\\leftarrow"
+    ],
+    "description": "\\leftarrow"
+  },
+  "lra": {
+    "prefix": "lra",
+    "body": [
+      "\\leftrightarrow"
+    ],
+    "description": "\\leftrightarrow"
+  },
+  "imp": {
+    "prefix": "imp",
+    "body": [
+      "\\implies"
+    ],
+    "description": "\\implies"
+  },
+  "impb": {
+    "prefix": "impb",
+    "body": [
+      "\\impliedby"
+    ],
+    "description": "\\impliedby"
+  },
+  "beg": {
+    "prefix": "beg",
+    "body": [
+      "\\begin{$1}$2",
+      "$0",
+      "\\end{$1}"
+    ],
+    "description": "Environment"
+  }
+}

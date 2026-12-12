@@ -1,0 +1,254 @@
+{
+  "em": {
+    "prefix": "em",
+    "body": [
+      "\\emph{$1}"
+    ],
+    "description": "\\emph"
+  },
+  "it": {
+    "prefix": "it",
+    "body": [
+      "\\textit{$1}"
+    ],
+    "description": "\\textit"
+  },
+  "bf": {
+    "prefix": "bf",
+    "body": [
+      "\\textbf{$1}"
+    ],
+    "description": "\\textbf"
+  },
+  "sc": {
+    "prefix": "sc",
+    "body": [
+      "\\textsc{$1}"
+    ],
+    "description": "\\textsc"
+  },
+  "ul": {
+    "prefix": "ul",
+    "body": [
+      "\\ul{$1}"
+    ],
+    "description": "\\ul"
+  },
+  "ol": {
+    "prefix": "ol",
+    "body": [
+      "\\overline{$1}"
+    ],
+    "description": "\\overline"
+  },
+  "rm": {
+    "prefix": "rm",
+    "body": [
+      "\\mathrm{$1}"
+    ],
+    "description": "\\mathrm"
+  },
+  "tt": {
+    "prefix": "tt",
+    "body": [
+      "\\text{$1}"
+    ],
+    "description": "\\text"
+  },
+  "par": {
+    "prefix": "par",
+    "body": [
+      "\\paragraph{$1}"
+    ],
+    "description": "\\paragraph"
+  },
+  "sr": {
+    "prefix": "sr",
+    "body": [
+      "\\sqrt{$1}"
+    ],
+    "description": "\\sqrt"
+  },
+  "en": {
+    "prefix": "en",
+    "body": [
+      "\\enquote{$1}"
+    ],
+    "description": "\\enquote"
+  },
+  "sec": {
+    "prefix": "sec",
+    "body": [
+      "\\section{$1}",
+      "$0"
+    ],
+    "description": "\\section"
+  },
+  "sec*": {
+    "prefix": "sec*",
+    "body": [
+      "\\section*{$1}",
+      "$0"
+    ],
+    "description": "\\section*"
+  },
+  "ssec": {
+    "prefix": "ssec",
+    "body": [
+      "\\subsection{$1}",
+      "$0"
+    ],
+    "description": "\\subsection"
+  },
+  "ssec*": {
+    "prefix": "ssec*",
+    "body": [
+      "\\subsection*{$1}",
+      "$0"
+    ],
+    "description": "\\subsection*"
+  },
+  "sssec": {
+    "prefix": "sssec",
+    "body": [
+      "\\subsubsection{$1}",
+      "$0"
+    ],
+    "description": "\\subsubsection"
+  },
+  "sssec*": {
+    "prefix": "sssec*",
+    "body": [
+      "\\subsubsection*{$1}",
+      "$0"
+    ],
+    "description": "\\subsubsection*"
+  },
+  "md": {
+    "prefix": "md",
+    "body": [
+      "\\\\[",
+      "  $1",
+      "\\\\]"
+    ],
+    "description": "Display math"
+  },
+  "enum": {
+    "prefix": "enum",
+    "body": [
+      "\\begin{enumerate}",
+      "  \\item $1",
+      "\\end{enumerate}"
+    ],
+    "description": "enumerate"
+  },
+  "item": {
+    "prefix": "item",
+    "body": [
+      "\\begin{itemize}",
+      "  \\item $1",
+      "\\end{itemize}"
+    ],
+    "description": "itemize"
+  },
+  "ci": {
+    "prefix": "ci",
+    "body": [
+      "\\\\${1|cite,autocite|}[$2]{$3}"
+    ],
+    "description": "Citation"
+  },
+  "te": {
+    "prefix": "te",
+    "body": [
+      "\\textcquote[$1]{$2}[$3]{$4}"
+    ],
+    "description": "\\textcquote"
+  },
+  "mi": {
+    "prefix": "mi",
+    "body": [
+      "\\$$1\\$"
+    ],
+    "description": "Inline math"
+  },
+  "pw": {
+    "prefix": "pw",
+    "body": [
+      "^{$1}"
+    ],
+    "description": "Superscript"
+  },
+  "_": {
+    "prefix": "_",
+    "body": [
+      "_{$1}"
+    ],
+    "description": "Subscript"
+  },
+  "fr": {
+    "prefix": "fr",
+    "body": [
+      "\\frac{$1}{$2}"
+    ],
+    "description": "Fraction"
+  },
+  "cd": {
+    "prefix": "cd",
+    "body": [
+      "\\cdot"
+    ],
+    "description": "\\cdot"
+  },
+  "mid": {
+    "prefix": "mid",
+    "body": [
+      "\\mid"
+    ],
+    "description": "\\mid"
+  },
+  "ra": {
+    "prefix": "ra",
+    "body": [
+      "\\rightarrow"
+    ],
+    "description": "\\rightarrow"
+  },
+  "la": {
+    "prefix": "la",
+    "body": [
+      "\\leftarrow"
+    ],
+    "description": "\\leftarrow"
+  },
+  "lra": {
+    "prefix": "lra",
+    "body": [
+      "\\leftrightarrow"
+    ],
+    "description": "\\leftrightarrow"
+  },
+  "imp": {
+    "prefix": "imp",
+    "body": [
+      "\\implies"
+    ],
+    "description": "\\implies"
+  },
+  "impb": {
+    "prefix": "impb",
+    "body": [
+      "\\impliedby"
+    ],
+    "description": "\\impliedby"
+  },
+  "beg": {
+    "prefix": "beg",
+    "body": [
+      "\\begin{$1}$2",
+      "$0",
+      "\\end{$1}"
+    ],
+    "description": "Environment"
+  }
+}
