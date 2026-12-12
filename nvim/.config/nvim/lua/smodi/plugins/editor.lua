@@ -5,7 +5,11 @@ add({
     gh("chentoast/marks.nvim"),
     gh("saghen/blink.cmp"),
     gh("saghen/blink.lib"),
+    "https://codeberg.org/andyg/leap.nvim",
 })
+
+require("leap").opts.labels = "arstdhneiowfpluyxcvm,."
+map({ "n", "x", "o" }, "S", "<Plug>(leap)", { desc = "Leap" })
 
 require("marks").setup()
 
