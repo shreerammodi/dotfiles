@@ -3,7 +3,7 @@
 :: resize @
 :: stack @
 
-alt - t : osascript -e 'tell application "Ghostty" to new window'
+alt - t : open -a "Rex"
 
 alt - r : yabai -m space --rotate 90
 alt - s : yabai -m space --layout "$(yabai -m query --spaces --space | jq -r 'if .type == "stack" then "bsp" else "stack" end')"
